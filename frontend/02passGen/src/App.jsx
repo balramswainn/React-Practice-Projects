@@ -253,3 +253,19 @@ export default App
 //   console.log("Hello");
 // }, 1000);
 // Yaad rakh bhai: useRef ka sabse important use hai DOM ko access karna aur aisi values store karna jinhe change karne par React ka re-render trigger nahi karna.
+
+
+// document.getElementById() se bhi DOM element target kar sakte hain. Lekin React mein useRef generally better approach hai. Samajh kyun.
+// Main difference kya hai?
+// getElementById()	
+// HTML element ko ID se search karta hai
+// ID unique rakhni padti hai	
+// DOM ko manually search karta hai	
+// React components mein global DOM search kar sakta hai	
+
+
+// useRef()
+// React directly DOM element ka reference deta hai
+// ID ki zaroorat nahi
+// 	React ke DOM lifecycle ke saath integrate hota hai
+// Particular component ke element ko access karna easy hai

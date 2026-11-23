@@ -298,7 +298,6 @@
 // console.log(fruits2);   //->  ['APPLE', 'MANGO', 'GRAPES', 'FRUIT4', 'FRUIT5']
 
 
-
 //==================================================
 
 // for in loop in array
@@ -366,12 +365,18 @@
 // console.log(person["age"]);
 // console.log(person.hobbies);
 
+// bracket notation ko dono chalte hain
+// 1. String ("") chahiye: Jab aapko property ka exact naam pata ho aur aap use directly likh rahe honge. (e.g., person["name"]) 
+// 2. Variable (bina quotes) chahiye: Jab property ka naam kisi variable ke andar chhupa ho. (e.g., fruits[index])
+// Agar aap loop ke andar fruits["index"] likh denge, toh JavaScript variable ki value nahi dekhega. Woh fruits object ke andar "index" naam ki property dhoondhne lagega, jo ki exist hi nahi karti (isliye undefined milega).
+// Jab aap fruits[index] likhte hain bina quotes ke, toh JavaScript samajh jata hai ki index ek variable hai. Woh pehle index ki value pata karta hai (jo ki 0, 1, 2 wagera hai) aur fir use loop up karta hai.
+
+
 // how to add key value pair to objects
 // person.gender ="make";
 // or
 // person["gender"] = "male";
 // console.log(person);   //-> {name: 'harshit', age: 22, hobbies: Array(3), gender: 'male'}
-
 
 
 // let obj={};

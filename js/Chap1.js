@@ -15,6 +15,9 @@
 
 
 // Babel is a JavaScript compiler that converts modern JavaScript code into older JavaScript code so it can run in older browsers.We use Babel to ensure that modern JavaScript features(like ES6+) work across older browsers that do not support them.
+// Do important points:
+// - Fixed target: Developer specific browser versions configure karta hai. Build un targets ke liye code generate karta hai.
+// - Latest supported features: Babel har feature ko blindly purane JavaScript mein convert nahi karta. Jo features target browsers already support karte hain, unhe generally unchanged chhod sakta hai.
 
 // keyword is a reserved word with a special meaning that cannot be used as an identifier (like a variable or function name). Examples include const, function, and if. 
 
@@ -101,6 +104,8 @@
 // index :- 
 // b a l r a m
 // 0 1 2 3 4 5
+
+// Kyun? Programming mein counting 0 se start karne ka rule follow kiya jata hai, isliye pehle element ka index 0 hota hai.
 
 // length :- 
 // b a l r a m
@@ -588,7 +593,7 @@
 
 // ===================================================
 
-// let and const creates block scope  .. global , functionscope pehle se hota hai
+// let and const creates block scope , .. global , functionscope pehle se hota hai
 // only one non primitive data type:- object 
 
 // dynmaic type vs static type 

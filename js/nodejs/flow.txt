@@ -1,0 +1,16 @@
+1. npm init -y (this will create package.json file)
+
+2. install all packages
+npm install express mongoose dotenv jsonwebtoken bcryptjs cors nodemon
+
+3. add this on package.json
+"scripts": {
+    "start":"node backend/server.js",
+    "dev":"nodemon backend/server.js"
+  },
+
+4. basic express code 
+5. mongodb -> project->cluster ....fhir connect kar
+db_username,db_password, db_uri  isse .env me save
+
+6. 
