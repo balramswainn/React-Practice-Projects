@@ -14,3 +14,9 @@ npm install express mongoose dotenv jsonwebtoken bcryptjs cors nodemon
 db_username,db_password, db_uri  isse .env me save
 
 6. 
+
+
+
+1. NodeJS is for running server side application, so all DOM manipulation and other frontend related applications are not present here.
+
+2. We can initiate a package using npm init . We can also add custom scripts there so that we can run multiple necessary tasks with a single command .

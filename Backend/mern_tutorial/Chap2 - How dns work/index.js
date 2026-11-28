@@ -210,7 +210,7 @@
 // Jab tum apna Express server hosting server pe upload karte ho:
 // 👉 Hosting server tumhara Node.js + Express code run karta है
 // 👉 Ab duniya ke users ki request tumhare Express routes me aati है
-// 👉 Response vahi Express server deta है
+// 👉 Response vahi Express server deta hai
 
 
 

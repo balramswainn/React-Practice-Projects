@@ -3,7 +3,7 @@ const http=require('http')
 
 const server = http.createServer((req,res)=>{      //http.createServer() creates a server object.
   console.log(req); 
-  // res.end("hey")            // orinally ye nhi tha ye likhne k baad response jaega and infinite refresh stop ho jaega
+  // res.end("hey")            // originally ye nhi tha ye likhne k baad response jaega and infinite refresh stop ho jaega
 });
 
 const PORT=3000;            //Defines the port number your server will listen on.
